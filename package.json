@@ -31,7 +31,7 @@
     "@actions/github": "^5.1.1",
     "@dqbd/tiktoken": "^1.0.22",
     "@octokit/action": "^5.0.2",
-    "groq-sdk": "^0.5.0",
+    "groq-sdk": "^1.1.2",
     "minimatch": "^7.4.2",
     "node-fetch": "^3.3.1",
     "p-limit": "^4.0.0"
